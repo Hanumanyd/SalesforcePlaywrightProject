@@ -10,7 +10,7 @@ export class CasePage extends BasePage {
     await this.waitForSpinnerToDisappear();
 
     // 1. Wait for New Case modal dialog
-    const modalDialog = this.page.locator('div[role="dialog"], .slds-modal__container').first();
+    const modalDialog = this.page.getByRole('dialog', { name: 'New Case' });
     await modalDialog.waitFor({ state: 'visible', timeout: 20000 });
 
     // 2. Validate key fields exist on modal
