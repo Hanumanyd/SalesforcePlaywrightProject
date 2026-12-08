@@ -15,6 +15,7 @@ setup('authenticate', async ({ page }) => {
   // 2. Open login page and sign in
   await page.goto(ENV.BASE_URL);
   await page.locator('#username').fill(ENV.USERNAME);
+   await page.locator('#Login').click();
   await page.locator('#password').fill(ENV.PASSWORD);
   await page.locator('#Login').click();
 
